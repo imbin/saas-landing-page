@@ -4,6 +4,9 @@
 ## Docs: https://gohugo.io/hugo-modules/
 ############################
 
+proxy: 'https://goproxy.cn,direct'
+private: 'none'
+
 imports:
   - path: github.com/HugoBlox/kit/modules/integrations/netlify
   - path: github.com/HugoBlox/kit/modules/blox

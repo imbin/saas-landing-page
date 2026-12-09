@@ -4,29 +4,29 @@
 
 main:
   - name: Home
-    url: /#top
+    url: /en/#top
     weight: 10
   - name: Features
-    url: /#features
+    url: /en/#features
     weight: 20
   - name: Compare
-    url: /#compare
+    url: /en/#compare
     weight: 25
   - name: Pricing
-    url: /#pricing
+    url: /en/#pricing
     weight: 30
   - name: FAQ
-    url: /#faq
+    url: /en/#faq
     weight: 35
   - name: Resources
     weight: 40
     hasChildren: true
   - parent: Resources
     name: Blog
-    url: blog/
+    url: /en/blog/
   - parent: Resources
     name: Changelog
-    url: /changelog/
+    url: /en/changelog/
 
 # Footer links (4-column layout)
 #   Top-level items become column headings, children become links.
@@ -35,23 +35,23 @@ footer:
     weight: 10
   - parent: Product
     name: Features
-    url: /#features
+    url: /en/#features
     weight: 10
   - parent: Product
     name: Solutions
-    url: /#solutions
+    url: /en/#solutions
     weight: 20
   - parent: Product
     name: Pricing
-    url: /#pricing
+    url: /en/#pricing
     weight: 30
   - parent: Product
     name: Compare
-    url: /#compare
+    url: /en/#compare
     weight: 35
   - parent: Product
     name: Changelog
-    url: /changelog/
+    url: /en/changelog/
     weight: 40
 
   - name: Company
@@ -62,7 +62,7 @@ footer:
     weight: 10
   - parent: Company
     name: Blog
-    url: /blog/
+    url: /en/blog/
     weight: 20
   - parent: Company
     name: Careers
@@ -96,9 +96,9 @@ footer:
     weight: 40
   - parent: Legal
     name: Privacy Policy
-    url: /privacy/
+    url: /en/privacy/
     weight: 10
   - parent: Legal
     name: Terms of Service
-    url: /terms/
+    url: /en/terms/
     weight: 20

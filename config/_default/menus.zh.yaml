@@ -1,0 +1,104 @@
+# Navigation Links
+#   To link a page section, specify the URL as a hash `/#` followed by the `id` of the section.
+#   The `weight` parameter defines the order that the links will appear in.
+
+main:
+  - name: 首页
+    url: /#top
+    weight: 10
+  - name: 功能
+    url: /#features
+    weight: 20
+  - name: 产品对比
+    url: /#compare
+    weight: 25
+  - name: 定价
+    url: /#pricing
+    weight: 30
+  - name: 常见问题
+    url: /#faq
+    weight: 35
+  - name: 资源
+    weight: 40
+    hasChildren: true
+  - parent: 资源
+    name: 博客
+    url: /blog/
+  - parent: 资源
+    name: 更新日志
+    url: /changelog/
+
+# Footer links (4-column layout)
+#   Top-level items become column headings, children become links.
+footer:
+  - name: 产品
+    weight: 10
+  - parent: 产品
+    name: 功能
+    url: /#features
+    weight: 10
+  - parent: 产品
+    name: 解决方案
+    url: /#solutions
+    weight: 20
+  - parent: 产品
+    name: 定价
+    url: /#pricing
+    weight: 30
+  - parent: 产品
+    name: 产品对比
+    url: /#compare
+    weight: 35
+  - parent: 产品
+    name: 更新日志
+    url: /changelog/
+    weight: 40
+
+  - name: 公司
+    weight: 20
+  - parent: 公司
+    name: 关于我们
+    url: "#"
+    weight: 10
+  - parent: 公司
+    name: 博客
+    url: /blog/
+    weight: 20
+  - parent: 公司
+    name: 加入我们
+    url: "#"
+    weight: 30
+  - parent: 公司
+    name: 联系我们
+    url: "#"
+    weight: 40
+
+  - name: 资源
+    weight: 30
+  - parent: 资源
+    name: 文档
+    url: "#"
+    weight: 10
+  - parent: 资源
+    name: 帮助中心
+    url: "#"
+    weight: 20
+  - parent: 资源
+    name: 社区
+    url: "#"
+    weight: 30
+  - parent: 资源
+    name: 服务状态
+    url: "#"
+    weight: 40
+
+  - name: 法律
+    weight: 40
+  - parent: 法律
+    name: 隐私政策
+    url: /privacy/
+    weight: 10
+  - parent: 法律
+    name: 服务条款
+    url: /terms/
+    weight: 20

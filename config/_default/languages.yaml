@@ -1,22 +1,18 @@
-# Languages
-#   Create a section for each of your site's languages.
-#   Documentation: https://docs.hugoblox.com/reference/language/
+zh:
+  label: 简体中文
+  locale: zh-Hans
+  weight: 1
+  params:
+    hugoblox:
+      identity:
+        tagline: 面向产品团队的客户反馈平台。
+        description: Beacon 汇集 Slack、邮件、客服和应用内的客户反馈，用 AI 找出值得优先处理的需求，为产品路线图提供依据。
+      locale:
+        date_format: 2006年1月2日
+        time_format: '15:04'
+        address_format: zh-CN
 
-# Default language
 en:
+  label: English
   locale: en-us
-  # Uncomment for multi-lingual sites, and move English content into `en` sub-folder.
-  #contentDir: content/en
-
-# Uncomment the lines below to configure your website in a second language.
-#zh:
-#  locale: zh-Hans
-#  contentDir: content/zh
-#  title: Chinese website title...
-#  params:
-#    description: Site description in Chinese...
-#  menu:
-#    main:
-#      - name: 传
-#        url: '#about'
-#        weight: 1
+  weight: 2
